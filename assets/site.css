@@ -62,3 +62,12 @@ header,main,footer{position:relative;z-index:1}
 
 /* order form v2 (2026-11-29) */
 .order-card{max-width:620px;padding:30px 32px}.order-form{display:flex;flex-direction:column;gap:20px;margin:0}.order-form label{display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:600;color:#4a463d}.order-form input,.order-form select,.order-form textarea{font:16px/1.5 system-ui,Tahoma,sans-serif;width:100%;padding:12px 14px;border:1px solid #d8d0c2;border-radius:6px;background:#fff;color:#242722}.order-form input:focus,.order-form select:focus,.order-form textarea:focus{outline:2px solid #c76a2c;outline-offset:1px;border-color:#c76a2c}.order-form textarea{resize:vertical;min-height:120px}.order-form button{align-self:flex-start;cursor:pointer;margin-top:4px}
+
+/* story/poem samples visual (2026-11-29) */
+.story-visual{display:flex;align-items:center;gap:30px;flex-wrap:wrap;margin-top:16px}
+.story-visual .book{position:relative;width:200px;flex:none;animation:story-float 5s ease-in-out infinite}
+.story-visual .book img{width:100%;height:auto;display:block;filter:drop-shadow(0 14px 18px rgba(90,45,20,.22))}
+.story-visual .pen{position:absolute;width:62px;height:62px;inset-inline-end:-18px;bottom:-14px;filter:drop-shadow(0 6px 10px rgba(90,45,20,.25))}
+@keyframes story-float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-10px) rotate(1deg)}}
+@media (prefers-reduced-motion:reduce){.story-visual .book{animation:none}}
+@media(max-width:560px){.story-visual{justify-content:center}}
