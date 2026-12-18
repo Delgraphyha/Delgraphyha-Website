@@ -48,6 +48,9 @@ for lang, _ in LANGS:
         s = re.sub(r'<header.*?</header>', lambda m: header(lang, page), s, count=1, flags=re.S)
         s = re.sub(r'<footer.*?</footer>', lambda m: footer(lang), s, count=1, flags=re.S)
         s = re.sub(r'site\.css\?v=\d+', f'site.css?v={CSS_V}', s)
+        if 'tozi-chat.css' not in s:
+            s = s.replace('</head>', f'<link rel="stylesheet" href="/assets/tozi-chat.css?v={CSS_V}"></head>', 1)
+            s = s.replace('</body>', f'<script src="/assets/tozi-chat.js?v={CSS_V}" data-api="{APP}" data-site="www" defer></script></body>', 1)
         s = re.sub(r'(<a class="skip" href="#main">)[^<]*', lambda m: m.group(1) + loc[lang]['skip'], s)
         if s != o:
             open(f, 'w', encoding='utf-8', newline='').write(s); changed += 1
