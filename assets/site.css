@@ -87,3 +87,5 @@ header.shell details.menu nav a{padding:13px 16px;min-height:44px;border-radius:
 }
 footer .footerlinks a{min-height:24px}
 :focus-visible{outline:3px solid #8f3b22;outline-offset:2px}
+/* tablet fix: emblem must never be wider than its grid column (RTL overflow at 768px) */
+.emblem img{max-width:100%}

@@ -5,7 +5,7 @@ import re, json, glob, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 APP = 'https://app.delgraphyha.com'
 LANGS = [('fa', 'فارسی'), ('de', 'Deutsch'), ('en', 'English')]
-CSS_V = '16'
+CSS_V = '17'
 loc = {l: json.load(open(f'{ROOT}/i18n/locales/{l}.json', encoding='utf-8')) for l, _ in LANGS}
 
 def header(lang, page):
