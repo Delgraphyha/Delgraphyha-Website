@@ -63,3 +63,6 @@
 ## یادداشت همگام‌سازی سراسری — ۲۰۲۶-۱۲-۰۱
 - `AGENTS.md` (سیاست سراسری همگام‌سازی) و `README.md` به این مخزن اضافه شدند.
 - این بخش فقط یادداشت همگام‌سازی/مستندسازی است، نه گزارش کامل کار؛ از زمان «پایان کار ۱۰ نوامبر» بالاتر تا امروز کارهای واقعی زیادی (صفحهٔ سفارش، کارت‌ها، دکمهٔ حمایت، داستان دوم و چند دور بازطراحی بصری) روی این سایت انجام شده که هنوز در بخش «وضعیت فعلی» بالا ثبت نشده — نشست بعدی باید آن بخش را با وضعیت واقعی امروز جایگزین کند.
+
+## 2026-12-18 - Unified shell (test version, not pushed)
+- tools/build_shell.py regenerates header/footer from i18n/locales/*.json; tools/main_hashes_baseline.json proves <main> unchanged. Chat assets are generated from the app repo (tools/sync_chat_to_site.mjs there). _headers: only script-src self and connect-src app origin added. Backup tag: backup-before-unify-20261218 (on GitHub). Local commits 23bfeff, 2efb2b5.
