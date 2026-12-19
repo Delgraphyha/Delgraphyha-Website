@@ -78,3 +78,6 @@
 
 ## 2026-12-18 - Unified shell (history; later pushed, see the status block at the top)
 - tools/build_shell.py regenerates header/footer from i18n/locales/*.json; tools/main_hashes_baseline.json proves <main> unchanged. Chat assets are generated from the app repo (tools/sync_chat_to_site.mjs there). _headers: only script-src self and connect-src app origin added. Backup tag: backup-before-unify-20261218 (on GitHub). Local commits 23bfeff, 2efb2b5.
+
+## 2026-12-19 (evening)
+- GPT commit ab12aab (legal corrections, FormSubmit removed) is live on main; it was merged into feat/unified-shell-20261218 as 13ec2b0 (widget v18 and the staging preview attribute kept). www links to the app Impressum.
