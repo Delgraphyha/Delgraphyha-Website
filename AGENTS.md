@@ -51,3 +51,10 @@ A new AI agent, with no access to prior chat history, must be able to continue t
 
 ### Execution limits
 This policy authorizes safe synchronization and documentation only. It is never, by itself, authorization to publish content, deploy, run paid TTS/rendering, spend API credits, or change operational settings — those still need their own explicit authorization.
+
+## سیاست دائمی شاخه‌ها — دستور مالک ۲۰۲۶-۱۲-۲۱
+- مرجع واحد تمام کارهای جدید، شاخهٔ `main` هر مخزن است. GPT، Claude، Codex و دیگر ایجنت‌ها باید ابتدا remote، شاخه و وضعیت تغییرات محلی را بررسی کنند؛ سپس پس از بازبینی و تست، تغییرات مجاز را مستقیماً در `main` commit/push و با خواندن مجدد از GitHub تأیید کنند.
+- بدون درخواست صریح مالک شاخهٔ feature/draft/work تازه نسازید، کار تکمیل‌شده را در شاخهٔ فرعی رها نکنید و درخواست تأیید تکراری برای merge تغییرات مجاز ندهید. دستور مالک برای انتقال کارهای ۱۹ تا ۲۱ دسامبر ۲۰۲۶ به main جایگزین HOLD قبلی merge است.
+- اگر main و یک شاخه واگرا هستند، فقط تغییرات بررسی‌شده را بدون از دست دادن تغییرات دیگر، با تست و حل تعارض منتقل کنید؛ force push، reset مخرب، حذف شاخه، بازنویسی تاریخچه یا کنار گذاشتن تغییرات محلی ممنوع است.
+- شاخهٔ استقرارِ موجود (مانند `cloudflare`) و اتصال‌های Production را بدون بررسی وابستگی‌ها یا مجوز انتشار تغییر ندهید. ثبت در main معادل مجوز انتشار عمومی، پرداخت، deploy، restart یا اجرای آزمایش پولی نیست. اگر push به main خودکار deploy می‌کند، پیش از push تست/هماهنگی انتشار ضروری است؛ مانع را ثبت کنید، راهکار را خودتان انجام دهید.
+- اطلاعات مالی، درآمد، هزینه، آمار تجاری و گزارش‌های خصوصی فقط در Google Drive خصوصی؛ هیچ رمز، توکن یا دادهٔ خصوصی در مخزن، Issue یا PR ثبت نشود.

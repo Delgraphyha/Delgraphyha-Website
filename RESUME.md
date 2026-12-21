@@ -8,14 +8,6 @@
 **قاعده:** هر کاری که روی این مخزن انجام می‌شود، همان‌جا در بخش «گزارش کارها» ثبت شود: تاریخ، چه کسی یا کدام دستگاه، چه کاری، وضعیت.
 در این پرونده هیچ کلید، رمز یا اطلاعات خصوصی نوشته نشود. این مخزن عمومی است.
 
-## >>> آخرین وضعیت واقعی (۱۸ دسامبر ۲۰۲۶، شب) <<<
-
-- Production (www): شاخهٔ `main` روی کامیت `d2fa9c8` زنده است (پوستهٔ یکپارچه با app، پنل‌های سه‌زبانه، چت‌بات مشترک).
-- شاخهٔ کار `feat/unified-shell-20261218` **ارسال شده** (کامیت `1f6dd6c` و جدیدتر)، انتشارنیافته. تغییرهای تازه: رفع سرریز تبلت فارسی (`.emblem img{max-width:100%}`)، اصلاح کنتراست پیوندهای زبان و شمارهٔ کارت‌ها، نسخهٔ دارایی ۱۷.
-- پیش‌نمایش واقعی: `https://feat-unified-shell-20261218.delgraphyha-website.pages.dev/fa/index.html` (و `/de/`، `/en/`).
-- بررسی‌ها: ۶۰ تصویر در پنج اندازه و سه زبان، صفر سرریز، صفر کنتراست ضعیف، پیوندها سالم، زبان هنگام رفت‌وبرگشت با app حفظ می‌شود (شواهد در مخزن مستندات، پوشهٔ `docs/platform/evidence_phase1_20261218`).
-- مرحلهٔ بعد: ادغام این شاخه در `main` فقط پس از تأیید مالک و پس از انتشار app؛ برنامهٔ انتشار و بازگشت در مخزن Worker، `docs/phase1/RELEASE_ROLLBACK_FA.md`. بازگشت: Rollback استقرار `d2fa9c8` در Pages.
-
 ## وضعیت فعلی (پایان کار ۱۰ نوامبر ۲۰۲۶)
 - پیوند سکوها: اپل‌موزیک `6792339597` / `6792307986`، آمازون `B0H9GDCXM9` / `B0H9G5GVW3`، تایدال `82964737` / `82958907` (دلگرافی‌ها / وندرووُلاگ)
 - هنرمندها در اسپاتیفای: دلگرافی‌ها `3fPjAWwLKPaJERPXuKzY71` و وندرووُلاگ `5TuKsNLofavF3WmLvB8dYr` (هر دو در حساب «اسپاتیفای برای هنرمندان» علی)
@@ -29,11 +21,9 @@
 
 ## روش کار
 - هر بار `assets/site.css` عوض شد، عدد `?v=` را در همهٔ صفحه‌ها یکی بالا ببرید تا مرورگرها نسخهٔ قدیمی را نشان ندهند.
-1. هر تغییر اول روی شاخهٔ `draft` می‌رود.
-2. پیش‌نمایش `draft` به علی نشان داده می‌شود.
-3. فقط بعد از تأیید علی، `draft` با ادغام سرراست به `main` می‌رود و منتشر می‌شود.
-4. به `main` مستقیم چیزی اضافه نمی‌شود.
-5. بعد از هر کار، همین پرونده به‌روز می‌شود.
+1. طبق دستور مالک از ۲۱ دسامبر، پس از بررسی و آزمون روی `main` commit/push کنید؛ شاخهٔ موقت جدید نسازید.
+2. اتصال انتشار خودکار را بررسی کنید و تغییرات آمادهٔ انتشار را فقط با مجوز مربوطه منتقل کنید.
+3. بعد از هر کار، همین پرونده به‌روز می‌شود.
 
 ## گزارش کارها
 | تاریخ | چه کسی | کار | وضعیت |
@@ -76,8 +66,10 @@
 - `AGENTS.md` (سیاست سراسری همگام‌سازی) و `README.md` به این مخزن اضافه شدند.
 - این بخش فقط یادداشت همگام‌سازی/مستندسازی است، نه گزارش کامل کار؛ از زمان «پایان کار ۱۰ نوامبر» بالاتر تا امروز کارهای واقعی زیادی (صفحهٔ سفارش، کارت‌ها، دکمهٔ حمایت، داستان دوم و چند دور بازطراحی بصری) روی این سایت انجام شده که هنوز در بخش «وضعیت فعلی» بالا ثبت نشده — نشست بعدی باید آن بخش را با وضعیت واقعی امروز جایگزین کند.
 
-## 2026-12-18 - Unified shell (history; later pushed, see the status block at the top)
+## 2026-12-18 - Unified shell (test version, not pushed)
 - tools/build_shell.py regenerates header/footer from i18n/locales/*.json; tools/main_hashes_baseline.json proves <main> unchanged. Chat assets are generated from the app repo (tools/sync_chat_to_site.mjs there). _headers: only script-src self and connect-src app origin added. Backup tag: backup-before-unify-20261218 (on GitHub). Local commits 23bfeff, 2efb2b5.
 
-## 2026-12-19 (evening)
-- GPT commit ab12aab (legal corrections, FormSubmit removed) is live on main; it was merged into feat/unified-shell-20261218 as 13ec2b0 (widget v18 and the staging preview attribute kept). www links to the app Impressum.
+## 2026-12-21 — owner-authorized main consolidation
+- Combined the December 18/19 branch's tablet RTL overflow and contrast corrections and asset version 18 with the already-merged legal content. Verified all 24 changed HTML files are identical to the previous main after ignoring asset version numbers; no content or production app routing changed.
+- Preview-only staging endpoint, CSP exception and widget selector intentionally excluded from production; main continues using the same production chat API and CSP. Earlier feature-branch preview records remain in Git history. This does not deploy the separate Worker or change its settings.
+- Owner mandates direct main-only workflow; earlier draft-first rule is superseded. Cloudflare Pages may automatically publish the reviewed static site changes after the main ref update; verify actual deployment separately.

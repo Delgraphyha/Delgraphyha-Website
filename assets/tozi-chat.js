@@ -1,8 +1,6 @@
 /* GENERATED from Delgraphyha-Shorts-Factory-Public/src/tozi_chat.js - do not edit here */
 (()=>{'use strict';
-const sc=document.currentScript,site=(sc&&sc.dataset.site)||'app';
-/* data-preview: a staging API used ONLY on *.pages.dev preview hosts (never on the real domains); no key is needed or stored */
-const api=((sc&&sc.dataset.preview&&/^[a-z0-9-]+.delgraphyha-website.pages.dev$/.test(location.hostname))?sc.dataset.preview:(sc&&sc.dataset.api))||'';
+const sc=document.currentScript,api=(sc&&sc.dataset.api)||'',site=(sc&&sc.dataset.site)||'app';
 const lang=(document.documentElement.lang||'de').slice(0,2);
 const L={de:{b:'Tozi fragen',t:'Tozi-Assistent',p:'Ihre Frage …',s:'Senden',c:'Schließen',e:'Der Assistent ist gerade nicht erreichbar.'},en:{b:'Ask Tozi',t:'Tozi assistant',p:'Your question …',s:'Send',c:'Close',e:'The assistant is not reachable right now.'},fa:{b:'پرسش از توزی',t:'دستیار توزی',p:'پرسش شما …',s:'ارسال',c:'بستن',e:'دستیار اکنون در دسترس نیست.'}}[lang]||{};
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};

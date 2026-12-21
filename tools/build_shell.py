@@ -6,7 +6,6 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 APP = 'https://app.delgraphyha.com'
 LANGS = [('fa', 'فارسی'), ('de', 'Deutsch'), ('en', 'English')]
 CSS_V = '18'
-PREVIEW_API = 'https://delgraphyha-app-staging.alimodiri08.workers.dev'  # used by the widget only on *.pages.dev preview hosts
 loc = {l: json.load(open(f'{ROOT}/i18n/locales/{l}.json', encoding='utf-8')) for l, _ in LANGS}
 
 def header(lang, page):
@@ -51,8 +50,8 @@ for lang, _ in LANGS:
         s = re.sub(r'site\.css\?v=\d+', f'site.css?v={CSS_V}', s)
         if 'tozi-chat.css' not in s:
             s = s.replace('</head>', f'<link rel="stylesheet" href="/assets/tozi-chat.css?v={CSS_V}"></head>', 1)
-            s = s.replace('</body>', f'<script src="/assets/tozi-chat.js?v={CSS_V}" data-api="{APP}" data-preview="{PREVIEW_API}" data-site="www" defer></script></body>', 1)
-        s = re.sub(r'<script src="/assets/tozi-chat\.js\?v=\d+"[^>]*data-site="www" defer></script>', f'<script src="/assets/tozi-chat.js?v={CSS_V}" data-api="{APP}" data-preview="{PREVIEW_API}" data-site="www" defer></script>', s)
+            s = s.replace('</body>', f'<script src="/assets/tozi-chat.js?v={CSS_V}" data-api="{APP}" data-site="www" defer></script></body>', 1)
+        s = re.sub(r'<script src="/assets/tozi-chat\.js\?v=\d+"[^>]*data-site="www" defer></script>', f'<script src="/assets/tozi-chat.js?v={CSS_V}" data-api="{APP}" data-site="www" defer></script>', s)
         s = re.sub(r'tozi-chat\.css\?v=\d+', f'tozi-chat.css?v={CSS_V}', s)
         s = re.sub(r'(<a class="skip" href="#main">)[^<]*', lambda m: m.group(1) + loc[lang]['skip'], s)
         if s != o:
