@@ -1,0 +1,44 @@
+/* ===== Winter theme 2026-12-22 (overrides site.css; remove the winter.css <link> to roll back) ===== */
+body{background:linear-gradient(180deg,#e8eff8 0,#dde8f4 420px,#e9eff6 900px,#f3f6fa 1400px);color:#1f2a36}
+a:hover{color:#2c5f8a}a:focus-visible{outline-color:#2c5f8a}
+.hero h1{color:#17324d}.number{color:#2c5f8a}
+.button{background:#2c5f8a;border-color:#2c5f8a;color:#fff}.button.secondary{background:transparent;border-color:#2c5f8a;color:#2c5f8a}.button:hover{background:#1f4a70;border-color:#1f4a70;color:#fff}
+.card{background:#fbfdff;border-color:#cddbea;border-top:4px solid #4a86b8;box-shadow:0 16px 34px -10px rgba(25,50,80,.28),0 4px 10px -2px rgba(25,50,80,.16)}
+.card:nth-child(2){border-top-color:#7fa8cf}.card:nth-child(3){border-top-color:#d9a03a}.card:nth-child(4){border-top-color:#5c7f9e}.card:hover{box-shadow:0 10px 24px rgba(25,50,80,.18)}
+.card.creator{border-top-color:#d9a03a}.badge-private{display:inline-block;margin-inline-start:8px;padding:1px 10px;border-radius:999px;font-size:12px;background:#fff1d1;color:#6b4a00;border:1px solid #e8c777;vertical-align:middle}
+.family a.fam{border-color:#cddbea;background:#fbfdff;color:#44566a}.family a.fam.on,.family a.fam[aria-current]{border-color:#2c5f8a;color:#1f4a70}
+.family a.fam.app{background:#2c5f8a;border-color:#2c5f8a;color:#fff}.family a.fam.creator{border-color:#d9a03a;background:#fff8e6;color:#5c4300}
+nav.main a.cta{background:#2c5f8a;color:#fff}header.shell details.menu summary{border-color:#cddbea;background:#fbfdff;color:#44566a}
+/* snow instead of leaves — decorative only */
+.leaves i,.leaves i:nth-child(2n),.leaves i:nth-child(3n){width:12px;height:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='10' r='7' fill='%23ffffff' stroke='%239fbad6' stroke-width='1.5'/%3E%3C/svg%3E") center/contain no-repeat;opacity:.9}
+.leaves i:nth-child(2n){width:8px;height:8px}.leaves i:nth-child(3n){width:16px;height:16px;opacity:.75}
+@media (prefers-reduced-motion:reduce){.leaves{display:none}}
+/* shell, language switch, eyebrow, chat widget */
+nav{border-bottom-color:#cddbea;background:rgba(232,239,248,.88)}nav a{color:#3b4d61}nav a:hover{background:#f3f8fe;color:#1f4a70}
+nav a[aria-current]{background:#2c5f8a;color:#fff;box-shadow:0 6px 14px -6px rgba(31,74,112,.55)}
+.family a.fam[aria-current]{background:#fbfdff;color:#1f4a70;box-shadow:none}
+.languages{background:#fbfdff;border-color:#cddbea}.languages a{color:#44566a}.languages a:hover{background:#e8eff8;color:#1f2a36}.languages a[aria-current]{background:#2c5f8a;color:#fff}
+.eyebrow{color:#2c5f8a}.scene .caption .eyebrow{color:#ffe0a3}
+body .tozi-fab,body .tozi-head{background:#2c5f8a}
+footer a:hover{color:#2c5f8a}
+
+/* photo banner (Winter Begins) */
+.scene{direction:ltr;justify-content:flex-end;align-items:flex-end;min-height:460px;background:#274a73 url(/assets/winter-lake.webp) 30% center/cover no-repeat;box-shadow:0 18px 40px rgba(20,40,70,.3)}
+.scene:before{background:linear-gradient(0deg,rgba(10,22,40,.55) 0,transparent 45%)}
+.scene .caption{direction:inherit;margin:22px;padding:26px 30px;max-width:520px;color:#f2f7fd;background:rgba(12,26,46,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.18);border-radius:14px;text-shadow:none}
+html[dir=rtl] .scene .caption{direction:rtl;text-align:start}
+.scene .caption .eyebrow{color:#ffe0a3}.scene h2{color:#fff}.scene p{color:#e6eff9}
+.scene .actions{display:flex;flex-wrap:wrap;gap:10px}.scene .button{background:#ffe0a3;border-color:#ffe0a3;color:#1d2b3c}.scene .button:hover{background:#fff;border-color:#fff;color:#1d2b3c}
+.scene .button.secondary{background:transparent;border-color:#fff;color:#fff}.scene .button.secondary:hover{background:rgba(255,255,255,.18);color:#fff}
+.emblem.scenic img{object-fit:cover}
+/* readability, edge spacing, mobile menu */
+body{font-size:17px}p,li{max-width:70ch}
+@media(max-width:680px){
+ header,main,footer{width:calc(100% - 44px)}
+ .scene{min-height:420px;background-position:22% center}.scene .caption{margin:14px;padding:20px}
+ header.shell details.menu summary{padding:14px 20px;font-size:16px;min-height:48px}
+ header.shell details.menu nav{background:#fbfdff;border:1px solid #cddbea;border-radius:14px;padding:8px;margin-top:8px}
+ header.shell details.menu nav a{font-size:16px;padding:14px 16px;min-height:48px;display:flex;align-items:center}
+ .family a.fam{font-size:14px}
+ .hero h1{font-size:clamp(34px,10vw,46px);line-height:1.2}
+}

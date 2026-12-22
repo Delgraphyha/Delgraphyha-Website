@@ -4,6 +4,7 @@ Never touches <main>. Run: python tools/build_shell.py   (then python tools/chec
 import re, json, glob, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 APP = 'https://app.delgraphyha.com'
+CREATOR = 'https://creator.delgraphyha.com'
 LANGS = [('fa', 'فارسی'), ('de', 'Deutsch'), ('en', 'English')]
 CSS_V = '18'
 loc = {l: json.load(open(f'{ROOT}/i18n/locales/{l}.json', encoding='utf-8')) for l, _ in LANGS}
@@ -21,12 +22,14 @@ def header(lang, page):
     family = (f'<nav class="family" aria-label="{t["family_label"]}">'
               f'<a href="index.html" class="fam on" aria-current="true">{t["fam_site"]}</a>'
               f'<a href="shorts-factory.html" class="fam"{sf_cur}>{t["fam_about"]}</a>'
-              f'<a href="{APP}/?lang={lang}" class="fam app" rel="noopener">{t["fam_app"]}</a></nav>')
+              f'<a href="{APP}/?lang={lang}" class="fam app" rel="noopener">{t["fam_app"]}</a>'
+              f'<a href="{CREATOR}/{lang}/index.html" class="fam creator" rel="noopener">{t["fam_creator"]}</a></nav>')
     return (f'<header class="shell"><div class="top"><a class="brand" href="index.html" dir="ltr">'
             f'<img class="logo" src="/assets/logo-128.webp" width="128" height="128" alt=""><span>Delgraphyha<small>{t["tagline"]}</small></span></a>'
             f'<div class="languages" aria-label="{t["lang_label"]}">{langs}</div></div>{family}'
             f'<details class="menu"><summary>{t["menu"]}</summary><nav aria-label="{t["nav_label"]}">{nav}'
             f'<a href="{APP}/preise?lang={lang}">{t["nav_pricing"]}</a>'
+            f'<a href="{CREATOR}/{lang}/index.html">{t["fam_creator"]}</a>'
             f'<a href="{APP}/anmelden?lang={lang}">{t["nav_login"]}</a></nav></details>'
             f'<nav class="main" aria-label="{t["nav_label"]}">{nav}'
             f'<a href="{APP}/preise?lang={lang}">{t["nav_pricing"]}</a>'
@@ -48,6 +51,8 @@ for lang, _ in LANGS:
         s = re.sub(r'<header.*?</header>', lambda m: header(lang, page), s, count=1, flags=re.S)
         s = re.sub(r'<footer.*?</footer>', lambda m: footer(lang), s, count=1, flags=re.S)
         s = re.sub(r'site\.css\?v=\d+', f'site.css?v={CSS_V}', s)
+        if 'winter.css' not in s:
+            s = re.sub(r'(<link rel="stylesheet" href="[^"]*site\.css\?v=\d+">)', r'\1<link rel="stylesheet" href="/assets/winter.css?v=1">', s, count=1)
         if 'tozi-chat.css' not in s:
             s = s.replace('</head>', f'<link rel="stylesheet" href="/assets/tozi-chat.css?v={CSS_V}"></head>', 1)
             s = s.replace('</body>', f'<script src="/assets/tozi-chat.js?v={CSS_V}" data-api="{APP}" data-site="www" defer></script></body>', 1)
