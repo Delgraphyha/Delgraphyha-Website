@@ -71,3 +71,15 @@ header.hdr .mpanel details.acc nav{padding-bottom:8px}header.hdr .mpanel details
 .card p:last-child{margin-bottom:0}
 header.hdr .mpanel details.acc>summary:after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);opacity:.7}
 header.hdr .mpanel details.acc>summary::-webkit-details-marker{display:none}
+/* cards polish round 3: equal rows, calm glass look, actions pinned to the bottom */
+.grid{align-items:stretch;gap:20px}
+.card{display:flex;flex-direction:column;background:linear-gradient(180deg,rgba(255,255,255,.92),rgba(244,249,255,.88));border:1px solid rgba(160,190,220,.55);border-radius:18px;padding:24px 26px;box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 18px 36px -24px rgba(23,50,77,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.card:hover{box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 22px 40px -22px rgba(23,50,77,.5);border-color:#8fb3d6}
+.card .ic{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#dfeaf7,#f4f8fd);border:1px solid #cddbea;margin-bottom:14px}
+.card h2{font-size:21px;margin-bottom:6px}
+.card p{line-height:1.8;font-size:15.5px}
+.card .platforms,.card .links,.card .button,.card .actions{margin-top:auto}
+.card p+.platforms,.card p+.links,.card p+.actions,.card p+.button{margin-top:auto;padding-top:6px}
+.card .button{align-self:flex-start;border-radius:999px;padding:10px 22px}
+.card .badge-private{font-size:11.5px}
+.card h2 .badge-private{display:inline-block;margin-inline-start:10px;padding:2px 11px;border-radius:999px;font:600 11.5px/1.6 system-ui,Tahoma,sans-serif;letter-spacing:.02em;background:#fff1d1;color:#6b4a00;border:1px solid #e8c777;vertical-align:middle;white-space:nowrap}
