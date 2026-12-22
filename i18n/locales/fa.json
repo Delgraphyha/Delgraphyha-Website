@@ -24,10 +24,13 @@
   "products": "محصولات",
   "prod_sf_d": "ساخت ویدیوهای کوتاه روایت‌دار و موسیقایی از متن، موسیقی و فیلم‌های خودتان.",
   "prod_cs_d": "آمار فقط‌خواندنی کانال یوتیوب شما. خصوصی و فقط با دعوت.",
-  "prod_open_app": "باز کردن برنامه",
+  "prod_open_app": "باز کردن برنامهٔ Shorts Factory",
   "prod_about": "دربارهٔ Shorts Factory",
   "signin_sf": "ورود به Shorts Factory",
   "signin_cs": "ورود به استودیوی سازندگان",
   "signin_note": "هر محصول حساب جداگانهٔ خودش را دارد.",
-  "lang_name": "فارسی"
+  "lang_name": "فارسی",
+  "menu_close": "بستن",
+  "menu_open": "منو",
+  "story_cta": "خواندن داستان‌ها"
 }

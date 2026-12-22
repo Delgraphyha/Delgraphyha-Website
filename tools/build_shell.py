@@ -23,11 +23,11 @@ def header(lang, page):
               f'<a class="item" href="{APP}/anmelden?lang={lang}" rel="noopener"><b>{t["signin_sf"]}</b></a>'
               f'<a class="item" href="{CREATOR}/auth/login?lang={lang}" rel="noopener"><b>{t["signin_cs"]}</b></a>'
               f'<p class="note">{t["signin_note"]}</p></div></details>')
-    mobile = (f'<details class="menu"><summary>{t["menu"]}</summary><div class="mpanel"><nav aria-label="{t["nav_label"]}">{nav}'
+    mobile = (f'<details class="menu"><summary aria-label="{t["menu"]}"><span class="mo">{t["menu"]}</span><span class="mc">{t["menu_close"]}</span></summary><div class="mpanel"><nav aria-label="{t["nav_label"]}">{nav}'
               f'<a href="{APP}/preise?lang={lang}">{t["nav_pricing"]}</a></nav>'
-              f'<p class="grp">{t["products"]}</p><nav><a href="shorts-factory.html">Shorts Factory</a><a href="{cs}" rel="noopener">{t["fam_creator"]}</a><a href="{sf}" rel="noopener">{t["prod_open_app"]} \u2197</a></nav>'
-              f'<p class="grp">{t["nav_login"]}</p><nav><a href="{APP}/anmelden?lang={lang}" rel="noopener">{t["signin_sf"]}</a><a href="{CREATOR}/auth/login?lang={lang}" rel="noopener">{t["signin_cs"]}</a></nav>'
-              f'<p class="note">{t["signin_note"]}</p><p class="grp">{t["lang_label"]}</p><div class="langrow">{langs}</div></div></details>')
+              f'<details class="acc"><summary>{t["products"]}</summary><nav><a href="shorts-factory.html">Shorts Factory</a><a href="{cs}" rel="noopener">{t["fam_creator"]}</a><a href="{sf}" rel="noopener">{t["prod_open_app"]} \u2197</a></nav></details>'
+              f'<details class="acc"><summary>{t["nav_login"]}</summary><nav><a href="{APP}/anmelden?lang={lang}" rel="noopener">{t["signin_sf"]}</a><a href="{CREATOR}/auth/login?lang={lang}" rel="noopener">{t["signin_cs"]}</a></nav><p class="note">{t["signin_note"]}</p></details>'
+              f'<details class="acc"><summary>{t["lang_label"]}</summary><div class="langrow">{langs}</div></details></div></details>')
     return (f'<header class="shell hdr"><div class="bar"><a class="brand" href="index.html" dir="ltr">'
             f'<img class="logo" src="/assets/logo-128.webp" width="44" height="44" alt=""><span class="bt"><b>Delgraphyha</b><small>{t["tagline"]}</small></span></a>'
             f'<nav class="main" aria-label="{t["nav_label"]}">{nav}{products}<a href="{APP}/preise?lang={lang}">{t["nav_pricing"]}</a></nav>'
@@ -52,9 +52,9 @@ for lang, _ in LANGS:
         if 'winter.css' not in s:
             s = re.sub(r'(<link rel="stylesheet" href="[^"]*site\.css\?v=\d+">)', r'\1<link rel="stylesheet" href="/assets/winter.css?v=1">', s, count=1)
         if 'header.css' not in s:
-            s = s.replace('</head>', '<link rel="stylesheet" href="/assets/header.css?v=1"></head>', 1)
+            s = s.replace('</head>', '<link rel="stylesheet" href="/assets/header.css?v=3"></head>', 1)
         if 'header.js' not in s:
-            s = s.replace('</body>', '<script src="/assets/header.js?v=1" defer></script></body>', 1)
+            s = s.replace('</body>', '<script src="/assets/header.js?v=2" defer></script></body>', 1)
         if 'tozi-chat.css' not in s:
             s = s.replace('</head>', f'<link rel="stylesheet" href="/assets/tozi-chat.css?v={CSS_V}"></head>', 1)
             s = s.replace('</body>', f'<script src="/assets/tozi-chat.js?v={CSS_V}" data-api="{APP}" data-site="www" defer></script></body>', 1)

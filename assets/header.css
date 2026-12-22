@@ -53,3 +53,21 @@ header.hdr details.menu .mpanel nav{background:none;border:0;border-radius:0;pad
 header.hdr .mpanel nav a{background:none;box-shadow:none;color:#2d3f52}
 header.hdr .mpanel nav a[aria-current]{background:#eef4fb;color:#17324d;font-weight:700;box-shadow:none}
 header.hdr .mpanel nav a:hover{background:#eef4fb;color:#17324d}
+/* ---- round 2 (GPT review): one scroll container, accordions, clear close, no floating widget over the menu, tighter cards ---- */
+header.hdr details.menu>summary .mc{display:none}header.hdr details.menu[open]>summary .mo{display:none}header.hdr details.menu[open]>summary .mc{display:inline}
+header.hdr details.menu>summary{padding:0 18px;font-size:15px}header.hdr details.menu[open]>summary{background:#17324d;color:#fff;border-color:#17324d}
+header.hdr .mpanel{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+html:has(header.hdr details.menu[open]){overflow:hidden}
+body:has(header.hdr details.menu[open]) .tozi-fab,body:has(header.hdr details.menu[open]) .tozi-panel,body:has(header.hdr details.menu[open]) .tozi-head{display:none!important}
+header.hdr .mpanel details.acc{border-top:1px solid #e1e9f2;margin-top:6px}
+header.hdr .mpanel details.acc>summary{display:flex;justify-content:space-between;width:100%;min-height:52px;padding:0 14px;border-radius:10px;font-size:16px;font-weight:700;color:#17324d;background:none;border:0}
+header.hdr .mpanel details.acc>summary:after{margin-inline-start:auto}
+header.hdr .mpanel details.acc[open]>summary:after{transform:rotate(-135deg) translateY(-2px)}
+header.hdr .mpanel details.acc nav{padding-bottom:8px}header.hdr .mpanel details.acc .langrow{padding:4px 10px 12px}
+@media(max-width:900px){header.hdr .mpanel{max-height:calc(100dvh - 60px)}}
+/* cards: compact, content-height */
+.grid{align-items:start;gap:18px}
+.card{padding:20px 22px}.card p{margin:0 0 10px}.card h2{margin-bottom:4px}.card .ic{margin-bottom:10px}
+.card p:last-child{margin-bottom:0}
+header.hdr .mpanel details.acc>summary:after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);opacity:.7}
+header.hdr .mpanel details.acc>summary::-webkit-details-marker{display:none}
