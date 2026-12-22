@@ -20,5 +20,14 @@
  "foot_imprint": "Impressum",
  "foot_agb": "AGB",
  "foot_line": "Musik und Geschichten",
- "skip": "Zum Inhalt"
+ "skip": "Zum Inhalt",
+  "products": "Produkte",
+  "prod_sf_d": "Erstellt erzählte und musikalische Kurzvideos aus eigenen Texten, Musik und Aufnahmen.",
+  "prod_cs_d": "Schreibgeschützte Statistiken Ihres YouTube-Kanals. Privat, nur auf Einladung.",
+  "prod_open_app": "App öffnen",
+  "prod_about": "Über Shorts Factory",
+  "signin_sf": "Bei Shorts Factory anmelden",
+  "signin_cs": "Bei Creator Studio anmelden",
+  "signin_note": "Jedes Produkt hat sein eigenes Konto.",
+  "lang_name": "Deutsch"
 }

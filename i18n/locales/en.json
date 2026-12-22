@@ -20,5 +20,14 @@
  "foot_imprint": "Legal notice",
  "foot_agb": "Terms of sale",
  "foot_line": "Music and stories",
- "skip": "Skip to content"
+ "skip": "Skip to content",
+  "products": "Products",
+  "prod_sf_d": "Make narrated and musical short videos from your own texts, music and footage.",
+  "prod_cs_d": "Read-only statistics for your YouTube channel. Private, invite only.",
+  "prod_open_app": "Open the app",
+  "prod_about": "About Shorts Factory",
+  "signin_sf": "Sign in to Shorts Factory",
+  "signin_cs": "Sign in to Creator Studio",
+  "signin_note": "Each product has its own account.",
+  "lang_name": "English"
 }

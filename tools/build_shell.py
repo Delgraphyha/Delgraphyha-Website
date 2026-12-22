@@ -11,29 +11,27 @@ loc = {l: json.load(open(f'{ROOT}/i18n/locales/{l}.json', encoding='utf-8')) for
 
 def header(lang, page):
     t = loc[lang]
-    nav = ''
-    for key, href in [('home','index.html'),('music','music.html'),('stories','stories.html'),('order','order.html')]:
-        cur = ' aria-current="page"' if page == href else ''
-        nav += f'<a href="{href}"{cur}>{t["nav_"+key]}</a>'
-    langs = ''.join(
-        f'<a href="../{l}/{page}" lang="{l}" hreflang="{l}"{" aria-current=\"true\"" if l==lang else ""}>{n}</a>'
-        for l, n in LANGS)
-    sf_cur = ' aria-current="page"' if page == 'shorts-factory.html' else ''
-    family = (f'<nav class="family" aria-label="{t["family_label"]}">'
-              f'<a href="index.html" class="fam on" aria-current="true">{t["fam_site"]}</a>'
-              f'<a href="shorts-factory.html" class="fam"{sf_cur}>{t["fam_about"]}</a>'
-              f'<a href="{APP}/?lang={lang}" class="fam app" rel="noopener">{t["fam_app"]}</a>'
-              f'<a href="{CREATOR}/{lang}/index.html" class="fam creator" rel="noopener">{t["fam_creator"]}</a></nav>')
-    return (f'<header class="shell"><div class="top"><a class="brand" href="index.html" dir="ltr">'
-            f'<img class="logo" src="/assets/logo-128.webp" width="128" height="128" alt=""><span>Delgraphyha<small>{t["tagline"]}</small></span></a>'
-            f'<div class="languages" aria-label="{t["lang_label"]}">{langs}</div></div>{family}'
-            f'<details class="menu"><summary>{t["menu"]}</summary><nav aria-label="{t["nav_label"]}">{nav}'
-            f'<a href="{APP}/preise?lang={lang}">{t["nav_pricing"]}</a>'
-            f'<a href="{CREATOR}/{lang}/index.html">{t["fam_creator"]}</a>'
-            f'<a href="{APP}/anmelden?lang={lang}">{t["nav_login"]}</a></nav></details>'
-            f'<nav class="main" aria-label="{t["nav_label"]}">{nav}'
-            f'<a href="{APP}/preise?lang={lang}">{t["nav_pricing"]}</a>'
-            f'<a class="cta" href="{APP}/anmelden?lang={lang}">{t["nav_login"]}</a></nav></header>')
+    def cur(h): return ' aria-current="page"' if page == h else ''
+    nav = ''.join(f'<a href="{h}"{cur(h)}>{t["nav_"+k]}</a>' for k, h in [('home','index.html'),('music','music.html'),('stories','stories.html'),('order','order.html')])
+    sf, cs = f'{APP}/?lang={lang}', f'{CREATOR}/{lang}/index.html'
+    products = (f'<details class="dd prod"><summary>{t["products"]}</summary><div class="panel" role="group" aria-label="{t["products"]}">'
+                f'<a class="item" href="shorts-factory.html"{cur("shorts-factory.html")}><b>Shorts Factory</b><span>{t["prod_sf_d"]}</span></a>'
+                f'<a class="item" href="{cs}" rel="noopener"><b>{t["fam_creator"]}</b><span>{t["prod_cs_d"]}</span></a>'
+                f'<a class="foot" href="{sf}" rel="noopener">{t["prod_open_app"]} \u2197</a></div></details>')
+    langs = ''.join(f'<a href="../{l}/{page}" lang="{l}" hreflang="{l}"{" aria-current=\"true\"" if l==lang else ""}>{loc[l]["lang_name"]}</a>' for l, _ in LANGS)
+    signin = (f'<details class="dd sign"><summary class="cta">{t["nav_login"]}</summary><div class="panel" role="group" aria-label="{t["nav_login"]}">'
+              f'<a class="item" href="{APP}/anmelden?lang={lang}" rel="noopener"><b>{t["signin_sf"]}</b></a>'
+              f'<a class="item" href="{CREATOR}/auth/login?lang={lang}" rel="noopener"><b>{t["signin_cs"]}</b></a>'
+              f'<p class="note">{t["signin_note"]}</p></div></details>')
+    mobile = (f'<details class="menu"><summary>{t["menu"]}</summary><div class="mpanel"><nav aria-label="{t["nav_label"]}">{nav}'
+              f'<a href="{APP}/preise?lang={lang}">{t["nav_pricing"]}</a></nav>'
+              f'<p class="grp">{t["products"]}</p><nav><a href="shorts-factory.html">Shorts Factory</a><a href="{cs}" rel="noopener">{t["fam_creator"]}</a><a href="{sf}" rel="noopener">{t["prod_open_app"]} \u2197</a></nav>'
+              f'<p class="grp">{t["nav_login"]}</p><nav><a href="{APP}/anmelden?lang={lang}" rel="noopener">{t["signin_sf"]}</a><a href="{CREATOR}/auth/login?lang={lang}" rel="noopener">{t["signin_cs"]}</a></nav>'
+              f'<p class="note">{t["signin_note"]}</p><p class="grp">{t["lang_label"]}</p><div class="langrow">{langs}</div></div></details>')
+    return (f'<header class="shell hdr"><div class="bar"><a class="brand" href="index.html" dir="ltr">'
+            f'<img class="logo" src="/assets/logo-128.webp" width="44" height="44" alt=""><span class="bt"><b>Delgraphyha</b><small>{t["tagline"]}</small></span></a>'
+            f'<nav class="main" aria-label="{t["nav_label"]}">{nav}{products}<a href="{APP}/preise?lang={lang}">{t["nav_pricing"]}</a></nav>'
+            f'<div class="tools"><details class="dd lang"><summary aria-label="{t["lang_label"]}">{lang.upper()}</summary><div class="panel langs">{langs}</div></details>{signin}{mobile}</div></div></header>')
 
 def footer(lang):
     t = loc[lang]
@@ -53,6 +51,10 @@ for lang, _ in LANGS:
         s = re.sub(r'site\.css\?v=\d+', f'site.css?v={CSS_V}', s)
         if 'winter.css' not in s:
             s = re.sub(r'(<link rel="stylesheet" href="[^"]*site\.css\?v=\d+">)', r'\1<link rel="stylesheet" href="/assets/winter.css?v=1">', s, count=1)
+        if 'header.css' not in s:
+            s = s.replace('</head>', '<link rel="stylesheet" href="/assets/header.css?v=1"></head>', 1)
+        if 'header.js' not in s:
+            s = s.replace('</body>', '<script src="/assets/header.js?v=1" defer></script></body>', 1)
         if 'tozi-chat.css' not in s:
             s = s.replace('</head>', f'<link rel="stylesheet" href="/assets/tozi-chat.css?v={CSS_V}"></head>', 1)
             s = s.replace('</body>', f'<script src="/assets/tozi-chat.js?v={CSS_V}" data-api="{APP}" data-site="www" defer></script></body>', 1)

@@ -1,0 +1,55 @@
+/* ===== Professional header + product cards (2026-12-22, preview). Loaded after winter.css; remove the <link> to roll back. ===== */
+header.hdr{position:sticky;top:0;z-index:30;width:100%;max-width:none;margin:0;padding:0;background:rgba(251,253,255,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid #cddbea}
+header.hdr .bar{display:flex;align-items:center;gap:20px;width:min(1180px,calc(100% - 40px));margin:0 auto;min-height:68px}
+header.hdr .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#17324d;flex:none}
+header.hdr .brand .logo{width:44px;height:44px;border-radius:50%;object-fit:cover}
+header.hdr .bt{display:flex;flex-direction:column;line-height:1.15}header.hdr .bt b{font-size:19px;letter-spacing:.01em}header.hdr .bt small{font-size:10.5px;letter-spacing:.14em;color:#5a6b7d}
+header.hdr nav{position:static;background:none;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;padding:0}
+header.hdr nav.main{display:flex;align-items:center;gap:2px;margin-inline-start:8px;flex:1}
+header.hdr nav.main>a,header.hdr summary{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:10px;color:#2d3f52;font-size:15px;font-weight:600;text-decoration:none;cursor:pointer;list-style:none;background:none;border:0;box-shadow:none}
+header.hdr summary::-webkit-details-marker{display:none}
+header.hdr nav.main>a:hover,header.hdr summary:hover{background:#e8eff8;color:#17324d}
+header.hdr nav.main>a[aria-current]{background:none;color:#17324d;box-shadow:inset 0 -2px 0 #2c5f8a;border-radius:0}
+header.hdr .dd{position:relative}
+header.hdr .dd>summary:after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);opacity:.7}
+header.hdr .dd[open]>summary{background:#e8eff8;color:#17324d}
+header.hdr .panel{position:absolute;top:calc(100% + 8px);inset-inline-start:0;min-width:300px;padding:8px;background:#fff;border:1px solid #cddbea;border-radius:14px;box-shadow:0 22px 44px -16px rgba(23,50,77,.35);display:flex;flex-direction:column;gap:2px;z-index:40}
+header.hdr .tools .panel{inset-inline-start:auto;inset-inline-end:0}
+header.hdr .panel .item{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border-radius:10px;text-decoration:none;color:#2d3f52;font-size:14px;line-height:1.55}
+header.hdr .panel .item b{font-size:15px;color:#17324d}header.hdr .panel .item span{color:#5a6b7d}
+header.hdr .panel .item:hover,header.hdr .panel .item[aria-current]{background:#eef4fb}
+header.hdr .panel .foot{border-radius:0;margin:4px 6px 2px;padding:10px 8px 6px;border-top:1px solid #e1e9f2;font-size:14px;font-weight:600;color:#2c5f8a;text-decoration:none}
+header.hdr .panel .note{margin:4px 14px 8px;font-size:12.5px;color:#5a6b7d}
+header.hdr .tools{display:flex;align-items:center;gap:8px;flex:none}
+header.hdr .lang>summary{padding:0 10px;font-size:13px;letter-spacing:.06em}header.hdr .langs{min-width:150px}
+header.hdr .langs a{padding:10px 14px;border-radius:10px;text-decoration:none;color:#2d3f52;font-size:14px}header.hdr .langs a:hover,header.hdr .langs a[aria-current]{background:#eef4fb;color:#17324d;font-weight:700}
+header.hdr .sign>summary.cta{background:#2c5f8a;color:#fff;padding:0 18px;border-radius:10px}header.hdr .sign>summary.cta:hover,header.hdr .sign[open]>summary.cta{background:#1f4a70;color:#fff}
+header.hdr summary:focus-visible,header.hdr a:focus-visible{outline:3px solid #2c5f8a;outline-offset:2px;border-radius:8px}
+header.hdr details.menu{display:none}
+header.hdr details.menu>summary{min-width:48px;justify-content:center;border:1px solid #cddbea;background:#fff}
+header.hdr details.menu>summary:after{display:none}
+header.hdr .mpanel{position:absolute;top:100%;left:0;right:0;max-height:calc(100vh - 60px);max-height:calc(100dvh - 60px);overflow:auto;background:#fbfdff;border-bottom:1px solid #cddbea;padding:14px 20px 28px;z-index:50}
+header.hdr .mpanel nav{display:flex;flex-direction:column;gap:2px}header.hdr .mpanel nav a{display:flex;align-items:center;min-height:48px;padding:0 14px;border-radius:10px;color:#2d3f52;font-size:16px;text-decoration:none}
+header.hdr .mpanel nav a:hover{background:#eef4fb}
+header.hdr .mpanel .grp{margin:18px 14px 4px;font-size:12px;font-weight:700;letter-spacing:.1em;color:#5a6b7d;text-transform:uppercase}
+header.hdr .mpanel .note{margin:10px 14px;font-size:13px;color:#5a6b7d}
+header.hdr .langrow{display:flex;gap:8px;padding:4px 10px}header.hdr .langrow a{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border:1px solid #cddbea;border-radius:10px;text-decoration:none;color:#2d3f52}header.hdr .langrow a[aria-current]{background:#2c5f8a;color:#fff;border-color:#2c5f8a}
+@media(max-width:900px){header.hdr nav.main,header.hdr .lang,header.hdr .sign{display:none}header.hdr details.menu{display:block}header.hdr .tools{margin-inline-start:auto}header.hdr .bar{min-height:60px;width:calc(100% - 32px)}header.hdr .bt small{display:none}}
+/* product cards: flat, one icon style, no numbers, no colour pills */
+.card{border-top:1px solid #cddbea;border-radius:16px;padding:24px;box-shadow:0 1px 2px rgba(23,50,77,.06);transition:box-shadow .2s,border-color .2s}
+.card:hover{transform:none;box-shadow:0 12px 28px -14px rgba(23,50,77,.35);border-color:#9fbbd6}
+.card:nth-child(n){border-top-color:#cddbea}.card.creator{border-top-color:#cddbea}
+.card .number{display:none}
+.card .ic{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:#e8eff8;color:#2c5f8a;margin-bottom:14px}
+.card .ic svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h2{margin:0 0 6px;font-size:20px;line-height:1.4;color:#17324d}.card h2 a{text-decoration:none}.card h2 a:hover{color:#2c5f8a}
+.card p{color:#44566a;margin:0 0 12px}
+.badge-private{display:block;margin:2px 0 0;padding:0;background:none;border:0;border-radius:0;font-size:13px;font-weight:600;color:#5a6b7d}
+.card .platforms{display:flex;flex-wrap:wrap;gap:8px}.card .pill{background:#fff;border:1px solid #cddbea;color:#2d3f52;box-shadow:none}.card .pill:hover{border-color:#2c5f8a;background:#f3f8fe}
+.card .links{display:flex;flex-wrap:wrap;gap:14px;margin:6px 0 0}.card .links a{font-weight:600;color:#2c5f8a;text-decoration:none}.card .links a:hover{text-decoration:underline}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+/* mobile panel: neutralise the older shell/winter nav boxes */
+header.hdr details.menu .mpanel nav{background:none;border:0;border-radius:0;padding:0;margin:0}
+header.hdr .mpanel nav a{background:none;box-shadow:none;color:#2d3f52}
+header.hdr .mpanel nav a[aria-current]{background:#eef4fb;color:#17324d;font-weight:700;box-shadow:none}
+header.hdr .mpanel nav a:hover{background:#eef4fb;color:#17324d}
