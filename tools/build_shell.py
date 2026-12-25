@@ -36,7 +36,7 @@ def header(lang, page):
 def footer(lang):
     t = loc[lang]
     links = ''.join(f'<a href="{h}">{t["foot_"+k]}</a>' for k, h in [('privacy','privacy.html'),('terms','terms.html'),('contact','contact.html')])
-    app = f'<a href="{APP}/impressum?lang={lang}">{t["foot_imprint"]}</a><a href="{APP}/agb?lang={lang}">{t["foot_agb"]}</a>'
+    app = f'<a href="impressum.html">{t["foot_imprint"]}</a><a href="{APP}/agb?lang={lang}">{t["foot_agb"]}</a>'
     return (f'<footer><div class="footerlinks">{links}{app}</div>'
             f'<p>Delgraphyha · {t["foot_line"]}</p></footer>')
 
