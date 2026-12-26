@@ -10,7 +10,7 @@ const panel=el('div','tozi-panel');panel.hidden=true;panel.setAttribute('role','
 const head=el('div','tozi-head');head.appendChild(el('span',null,L.t));const x=el('button',null,'×');x.type='button';x.setAttribute('aria-label',L.c);head.appendChild(x);
 const log=el('div','tozi-log');log.setAttribute('aria-live','polite');const sug=el('div','tozi-sug');
 const form=el('form','tozi-form');const inp=el('input');inp.type='text';inp.maxLength=300;inp.placeholder=L.p;inp.setAttribute('aria-label',L.p);const go=el('button',null,L.s);go.type='submit';form.append(inp,go);
-const note=el('div','tozi-note',L.n+' ');const pl=el('a',null,L.d);pl.href=site==='www'?'/'+lang+'/privacy.html':'/datenschutz';note.appendChild(pl);panel.append(head,note,log,sug,form);document.body.append(fab,panel);
+const note=el('div','tozi-note',L.n+' ');const pl=el('a',null,L.d);pl.href=site==='app'?'/datenschutz':'/'+lang+'/privacy.html';note.appendChild(pl);panel.append(head,note,log,sug,form);document.body.append(fab,panel);
 let started=false;
 function add(cls,text,links){const m=el('div','tozi-msg '+cls,text);(links||[]).forEach(l=>{const a=el('a',null,l[0]);a.href=l[1];m.appendChild(a)});log.appendChild(m);log.scrollTop=log.scrollHeight}
 function showSug(list){sug.textContent='';(list||[]).forEach(s=>{const b=el('button',null,s.label);b.type='button';b.onclick=()=>ask(s.label);sug.appendChild(b)})}
