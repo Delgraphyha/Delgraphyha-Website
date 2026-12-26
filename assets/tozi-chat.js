@@ -1,5 +1,6 @@
 /* GENERATED from Delgraphyha-Shorts-Factory-Public/src/tozi_chat.js - do not edit here */
 (()=>{'use strict';
+if(location.hostname==='delgraphyha-website.pages.dev'){location.replace('https://www.delgraphyha.com'+location.pathname+location.search+location.hash);return}
 const sc=document.currentScript,api=(sc&&sc.dataset.api)||'',site=(sc&&sc.dataset.site)||'app';
 const lang=(document.documentElement.lang||'de').slice(0,2);
 const L={de:{b:'Tozi fragen',t:'Tozi-Assistent',p:'Ihre Frage …',s:'Senden',c:'Schließen',n:'Automatischer KI-Assistent, kein Mensch.',d:'Datenschutz',e:'Der Assistent ist gerade nicht erreichbar.'},en:{b:'Ask Tozi',t:'Tozi assistant',p:'Your question …',s:'Send',c:'Close',n:'Automated AI assistant, not a human.',d:'Privacy',e:'The assistant is not reachable right now.'},fa:{b:'پرسش از توزی',t:'دستیار توزی',p:'پرسش شما …',s:'ارسال',c:'بستن',n:'دستیار خودکار هوش مصنوعی، نه انسان.',d:'حریم خصوصی',e:'دستیار اکنون در دسترس نیست.'}}[lang]||{};

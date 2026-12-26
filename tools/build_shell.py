@@ -56,10 +56,10 @@ for lang, _ in LANGS:
         if 'header.js' not in s:
             s = s.replace('</body>', '<script src="/assets/header.js?v=2" defer></script></body>', 1)
         if 'tozi-chat.css' not in s:
-            s = s.replace('</head>', f'<link rel="stylesheet" href="/assets/tozi-chat.css?v=19"></head>', 1)
-            s = s.replace('</body>', f'<script src="/assets/tozi-chat.js?v=19" data-api="https://tozi.delgraphyha.com" data-site="www" defer></script></body>', 1)
-        s = re.sub(r'<script src="/assets/tozi-chat\.js\?v=\d+"[^>]*data-site="www" defer></script>', f'<script src="/assets/tozi-chat.js?v=19" data-api="https://tozi.delgraphyha.com" data-site="www" defer></script>', s)
-        s = re.sub(r'tozi-chat\.css\?v=\d+', f'tozi-chat.css?v=19', s)
+            s = s.replace('</head>', f'<link rel="stylesheet" href="/assets/tozi-chat.css?v=20"></head>', 1)
+            s = s.replace('</body>', f'<script src="/assets/tozi-chat.js?v=20" data-api="https://tozi.delgraphyha.com" data-site="www" defer></script></body>', 1)
+        s = re.sub(r'<script src="/assets/tozi-chat\.js\?v=\d+"[^>]*data-site="www" defer></script>', f'<script src="/assets/tozi-chat.js?v=20" data-api="https://tozi.delgraphyha.com" data-site="www" defer></script>', s)
+        s = re.sub(r'tozi-chat\.css\?v=\d+', f'tozi-chat.css?v=20', s)
         s = re.sub(r'(<a class="skip" href="#main">)[^<]*', lambda m: m.group(1) + loc[lang]['skip'], s)
         if s != o:
             open(f, 'w', encoding='utf-8', newline='').write(s); changed += 1
