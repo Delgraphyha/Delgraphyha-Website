@@ -73,3 +73,9 @@
 - Combined the December 18/19 branch's tablet RTL overflow and contrast corrections and asset version 18 with the already-merged legal content. Verified all 24 changed HTML files are identical to the previous main after ignoring asset version numbers; no content or production app routing changed.
 - Preview-only staging endpoint, CSP exception and widget selector intentionally excluded from production; main continues using the same production chat API and CSP. Earlier feature-branch preview records remain in Git history. This does not deploy the separate Worker or change its settings.
 - Owner mandates direct main-only workflow; earlier draft-first rule is superseded. Cloudflare Pages may automatically publish the reviewed static site changes after the main ref update; verify actual deployment separately.
+
+
+## 2026-12-28 — DELIOV & TOZI public introduction
+- Owner requested public project introduction and a five-language funding-status section on the existing website. Added `#initiative` to the root `index.html` in FA/DE/EN/FR/ES. Existing music links, chat, CSP, and infrastructure unchanged. Static HTML only; no Worker/D1, new service, or external payment integration.
+- Status explicitly pending verification and payments disabled. No bank details, payment collection, amounts, private financial data, or guaranteed returns published. Public descriptions distinguish development from future infrastructure. Existing DELIOV documentation and TOZI architecture reviewed; exact nine-page dossier not located.
+- Checked HTML parser, five languages/directions, unique anchors, no inline JS/CSS, preservation of chat. GitHub root change independently re-read and verified. Cloudflare deployment status needs separate verification.
