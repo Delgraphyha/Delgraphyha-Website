@@ -85,3 +85,6 @@
 
 ## 2027-01-02 — TOZI AI public page (owner missions fb9616241581 + 6a883891a0f7)
 New /fa|de|en/tozi-ai (story, status, 8-stage roadmap, support by mailto partnerships@), /tozi-ai -> /en/tozi-ai, menu link on all language pages, banner on the home pages and "/". Texts live in tools/build_tozi_ai.py (then build_shell.py, seo_inject.py). Status figures are as of 2027-01-02. No payments, forms or data collection. Rollback: revert this commit.
+
+## 2027-01-02 — TOZI AI page text rewrite (owner mission 966b7e649021)
+Shorter partner-facing copy in fa/de/en, progress cards, one status sentence instead of repeated disclaimers, languages note (German proposed, under review), partnership section. No amounts or payments. Rollback: revert this commit.
