@@ -91,3 +91,6 @@ Shorter partner-facing copy in fa/de/en, progress cards, one status sentence ins
 
 ## 2027-01-02 — owner-approved language goal and support stages (mission 2077764009e9)
 Main model aims at English + German from the start (small English pilot first, Persian later); six support stages without amounts. Rollback: revert this commit.
+
+## 2027-01-02 TOZI page: German raw data
+fa/de/en tozi-ai updated (owner chat order), live, commit eceb186. Download unfinished: 15.5 GB German verified; update the numbers when download_de.log says finished. Rollback: git revert eceb186.
