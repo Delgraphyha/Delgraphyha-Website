@@ -88,3 +88,6 @@ New /fa|de|en/tozi-ai (story, status, 8-stage roadmap, support by mailto partner
 
 ## 2027-01-02 — TOZI AI page text rewrite (owner mission 966b7e649021)
 Shorter partner-facing copy in fa/de/en, progress cards, one status sentence instead of repeated disclaimers, languages note (German proposed, under review), partnership section. No amounts or payments. Rollback: revert this commit.
+
+## 2027-01-02 — owner-approved language goal and support stages (mission 2077764009e9)
+Main model aims at English + German from the start (small English pilot first, Persian later); six support stages without amounts. Rollback: revert this commit.

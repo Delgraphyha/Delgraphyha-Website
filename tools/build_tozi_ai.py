@@ -11,9 +11,9 @@ CSS = '<link rel="stylesheet" href="/assets/tozi-ai.css?v=1">'
 T = {}
 T['de'] = dict(
     dir='ltr', title='TOZI AI – Unabhängige KI aus Hamburg — Delgraphyha',
-    desc='TOZI AI: ein eigenfinanziertes Forschungs- und Entwicklungsprojekt aus Hamburg zum Aufbau eines eigenständigen Sprachmodells. Wir suchen Partner für den nächsten Entwicklungsschritt.',
+    desc='TOZI AI: ein unabhängiges Forschungsprojekt aus Hamburg mit dem Ziel eines eigenständigen Sprachmodells für Englisch und Deutsch. Wir suchen Partner für den nächsten Entwicklungsschritt.',
     h1='TOZI AI – Unabhängige KI aus Hamburg',
-    lead='Ein eigenfinanziertes Forschungs- und Entwicklungsprojekt zum Aufbau eines eigenständigen Sprachmodells. Wir verbinden eigene Modellentwicklung mit einer nachvollziehbaren Datenbasis und suchen Partner für den nächsten Entwicklungsschritt.',
+    lead='Ein eigenfinanziertes Forschungs- und Entwicklungsprojekt zum Aufbau eines eigenständigen Sprachmodells für Englisch und Deutsch. Wir verbinden eigene Modellentwicklung mit einer nachvollziehbaren Datenbasis und suchen Partner für den nächsten Entwicklungsschritt.',
     cta='Projekt unterstützen', cta2='Forschungs- und Entwicklungspartnerschaft',
     nav_story='Entstehung', nav_status='Fortschritt', nav_road='Fahrplan', nav_help='Partnerschaft',
     story_h='Die Entstehung von TOZI AI',
@@ -25,13 +25,17 @@ T['de'] = dict(
     source='Quellen: FineWeb-Edu und englische Wikipedia. Es handelt sich um Rohdaten; die Nutzungsrechte werden noch geklärt.',
     honest='Das eigenständige Sprachmodell befindet sich in Vorbereitung; das Training hat noch nicht begonnen. Der aktuelle Website-Chat ist technisch getrennt. Datenrechte und Rechenzugang werden vorab geklärt.',
     date='Entwicklungsbericht, Stand 2. Januar 2027',
-    lang_h='Sprachen', langs_p='Der erste Pilot erfolgt auf Englisch. Deutsch wird als nächster Weg vorgeschlagen und derzeit geprüft. Persisch ist für später vorgesehen.',
+    lang_h='Sprachen', langs_p='Das Hauptmodell soll von Anfang an auf Englisch und Deutsch ausgelegt werden; Architektur und Tokenizer werden für beide Sprachen entworfen. Der erste kleine Pilot erfolgt auf Englisch, Persisch folgt in späteren Stufen. Gesammelt ist bisher nur ein englisches Korpus: Deutsche Daten wurden noch nicht heruntergeladen.',
+    stages_h='Stufen der Unterstützung',
+    stages=[('Machbarkeitsnachweis', 'ein kleines englisches Testmodell mit dokumentierter Datenbasis'), ('Rechenzeit, Beratung und Forschungspartner', 'gesicherter Zugang, geprüfte Datenrechte, fachliche Begutachtung'),
+            ('Zweisprachiges Modell', 'ein Modell für Englisch und Deutsch mit getrennter Bewertung je Sprache'), ('Weitere Fähigkeiten', 'geprüfte Erweiterungen wie Anweisungen, Gedächtnis und Werkzeuge'),
+            ('Anwendungspilot', 'eine konkrete Anwendung mit einem Partner aus Wissenschaft oder Industrie'), ('Langfristige Infrastruktur', 'verlässlicher Betrieb und Weiterentwicklung')],
     road_h='Fahrplan',
     road=[('Erste Datensammlung', 'Abgeschlossen', 'done'), ('Erste Prüfung', 'Erfolgt, Rechte in Klärung', 'done'), ('Datenaufbereitung und Werkzeuge', 'Läuft', 'now'),
-          ('Tokenizer', 'Im Entwurf', 'plan'), ('Modellarchitektur', 'Entwurf und Prüfung', 'plan'), ('Training', 'Nächste Etappe nach Klärung', 'later'),
+          ('Tokenizer', 'Im Entwurf (Englisch und Deutsch)', 'plan'), ('Modellarchitektur', 'Entwurf und Prüfung', 'plan'), ('Training', 'Nächste Etappe nach Klärung', 'later'),
           ('Gedächtnis, Schlussfolgern, Lernen', 'Späteres Ziel', 'later'), ('Anwendung mit Partnern', 'Späteres Ziel', 'later')],
     help_h='Partnerschaft und Unterstützung',
-    help_p='Der nächste Schritt gelingt gemeinsam. Wir suchen Hochschulen, Forschungseinrichtungen, Unternehmen und Förderstellen, die Stufe für Stufe mitgehen: vom Zugang zu Rechenleistung über ein kleines englisches Testmodell bis zu einer Anwendung mit einem Partner.',
+    help_p='Der nächste Schritt gelingt gemeinsam. Wir suchen Hochschulen, Forschungseinrichtungen, Unternehmen und Förderstellen, die Stufe für Stufe mitgehen.',
     help=[('Rechenzugang', 'GPU-Zeit, Server und technische Beratung.'), ('Forschung', 'Wissenschaftliche Zusammenarbeit und Begutachtung.'),
           ('Datenrecht', 'Beratung zu Urheberrecht, Datenschutz und Lizenzen.'), ('Förderung', 'Gespräche über Programme, Partnerschaften und künftige Unterstützung.')],
     subject='TOZI AI Partnerschaft',
@@ -40,9 +44,9 @@ T['de'] = dict(
 
 T['en'] = dict(
     dir='ltr', title='TOZI AI – Independent AI from Hamburg — Delgraphyha',
-    desc='TOZI AI: a self-funded research and development project from Hamburg building an independent language model. We are looking for partners for the next step.',
+    desc='TOZI AI: an independent research project from Hamburg aiming at its own language model for English and German. We are looking for partners for the next step.',
     h1='TOZI AI – Independent AI from Hamburg',
-    lead='A self-funded research and development project to build an independent language model. We combine our own model development with a traceable data foundation and are looking for partners for the next stage.',
+    lead='A self-funded research and development project to build an independent language model for English and German. We combine our own model development with a traceable data foundation and are looking for partners for the next stage.',
     cta='Support the project', cta2='Research and development partnership',
     nav_story='The story', nav_status='Progress', nav_road='Roadmap', nav_help='Partnership',
     story_h='The story behind TOZI AI',
@@ -54,13 +58,17 @@ T['en'] = dict(
     source='Sources: FineWeb-Edu and English Wikipedia. This is raw data; the rights to use it are still being clarified.',
     honest='The independent language model is in preparation; training has not started yet. The current website chat is technically separate. Data rights and access to computing are being settled first.',
     date='Development report, as of 2 January 2027',
-    lang_h='Languages', langs_p='The first pilot is in English. German is proposed as the next path and is under review. Persian is planned for later.',
+    lang_h='Languages', langs_p='The main model is intended to cover English and German from the start, with architecture and tokenizer designed for both. The first small pilot is in English; Persian follows in later stages. So far only an English corpus has been collected: no German data has been downloaded yet.',
+    stages_h='Stages of support',
+    stages=[('Proof of concept', 'a small English test model with a documented data foundation'), ('Compute, advice and research partners', 'secured access, examined data rights, expert review'),
+            ('Bilingual model', 'one model for English and German, evaluated separately per language'), ('Further abilities', 'tested extensions such as instructions, memory and tools'),
+            ('Application pilot', 'a concrete use with a scientific or industrial partner'), ('Long-term infrastructure', 'reliable operation and further development')],
     road_h='Roadmap',
     road=[('Initial data collection', 'Done', 'done'), ('Initial examination', 'Done, rights being clarified', 'done'), ('Data preparation and tools', 'In progress', 'now'),
-          ('Tokenizer', 'Being designed', 'plan'), ('Model architecture', 'Design and review', 'plan'), ('Training', 'Next stage after clarification', 'later'),
+          ('Tokenizer', 'Being designed (English and German)', 'plan'), ('Model architecture', 'Design and review', 'plan'), ('Training', 'Next stage after clarification', 'later'),
           ('Memory, reasoning, learning', 'Later goal', 'later'), ('Application with partners', 'Later goal', 'later')],
     help_h='Partnership and support',
-    help_p='The next step works best together. We are looking for universities, research institutes, companies and funding bodies to move forward stage by stage: from access to computing, through a small English test model, to an application with a partner.',
+    help_p='The next step works best together. We are looking for universities, research institutes, companies and funding bodies to move forward stage by stage.',
     help=[('Computing', 'GPU time, servers and technical advice.'), ('Research', 'Scientific cooperation and review.'),
           ('Data law', 'Advice on copyright, data protection and licences.'), ('Funding', 'Talks about programmes, partnerships and future support.')],
     subject='TOZI AI Partnership',
@@ -69,9 +77,9 @@ T['en'] = dict(
 
 T['fa'] = dict(
     dir='rtl', title='توزی: هوش مصنوعی مستقل از هامبورگ (TOZI AI) — Delgraphyha',
-    desc='TOZI AI پروژهٔ پژوهش و توسعهٔ خودتأمین در هامبورگ برای ساخت یک مدل زبانی مستقل است. برای گام بعدی به دنبال همکار هستیم.',
+    desc='TOZI AI پروژهٔ پژوهشی مستقل در هامبورگ با هدف ساخت مدل زبانی خودمان برای انگلیسی و آلمانی است. برای گام بعدی به دنبال همکار هستیم.',
     h1='توزی: هوش مصنوعی مستقل از هامبورگ',
-    lead='پروژهٔ پژوهش و توسعه‌ای با هزینهٔ شخصی برای ساخت یک مدل زبانی مستقل. توسعهٔ مدل خودمان را با پایهٔ دادهٔ قابل پیگیری همراه می‌کنیم و برای گام بعدی به دنبال همکار هستیم.',
+    lead='پروژهٔ پژوهش و توسعه‌ای با هزینهٔ شخصی برای ساخت یک مدل زبانی مستقل به زبان‌های انگلیسی و آلمانی. توسعهٔ مدل خودمان را با پایهٔ دادهٔ قابل پیگیری همراه می‌کنیم و برای گام بعدی به دنبال همکار هستیم.',
     cta='حمایت از پروژه', cta2='همکاری پژوهش و توسعه',
     nav_story='داستان پروژه', nav_status='پیشرفت', nav_road='نقشهٔ راه', nav_help='همکاری',
     story_h='داستان شکل‌گیری توزی',
@@ -83,13 +91,17 @@ T['fa'] = dict(
     source='منابع: FineWeb-Edu و ویکی‌پدیای انگلیسی. این‌ها دادهٔ خام‌اند و حق استفاده از آن‌ها در حال روشن‌شدن است.',
     honest='مدل زبانی مستقل در مرحلهٔ آماده‌سازی است و آموزش آن هنوز آغاز نشده. گفت‌وگوی فعلی سایت از نظر فنی جداست. حق استفاده از داده و دسترسی پردازشی پیش از آموزش روشن می‌شود.',
     date='گزارش توسعه، وضعیت در ۲ ژانویهٔ ۲۰۲۷',
-    lang_h='زبان‌ها', langs_p='آزمایش نخست به انگلیسی است. آلمانی به‌عنوان مسیر بعدی پیشنهاد شده و در دست بررسی است. فارسی برای آینده در نظر است.',
+    lang_h='زبان‌ها', langs_p='هدف این است که مدل اصلی از ابتدا انگلیسی و آلمانی را پوشش دهد و معماری و توکنایزر برای هر دو طراحی شوند. نخستین آزمایش کوچک به انگلیسی است و فارسی در مراحل بعد می‌آید. تا امروز فقط دادهٔ انگلیسی گردآوری شده و هنوز هیچ دادهٔ آلمانی دانلود نشده است.',
+    stages_h='مراحل حمایت',
+    stages=[('اثبات امکان', 'یک مدل آزمایشی کوچک انگلیسی با پایهٔ دادهٔ مستند'), ('پردازش، مشاوره و همکار علمی', 'دسترسی مطمئن، بررسی حقوق داده و بازبینی تخصصی'),
+            ('مدل دوزبانه', 'یک مدل برای انگلیسی و آلمانی با سنجش جداگانه برای هر زبان'), ('توانایی‌های بیشتر', 'افزوده‌های آزموده مانند دستورپذیری، حافظه و ابزارها'),
+            ('آزمایش کاربردی', 'یک کاربرد مشخص همراه با شریک علمی یا صنعتی'), ('زیرساخت بلندمدت', 'بهره‌برداری پایدار و توسعهٔ ادامه‌دار')],
     road_h='نقشهٔ راه',
     road=[('جمع‌آوری اولیهٔ داده', 'کامل شده', 'done'), ('بررسی اولیه', 'انجام شده، حقوق در حال روشن‌شدن', 'done'), ('آماده‌سازی داده و ابزارها', 'در جریان', 'now'),
-          ('توکنایزر', 'در حال طراحی', 'plan'), ('معماری مدل', 'طراحی و بررسی', 'plan'), ('آموزش مدل', 'گام بعدی پس از روشن‌شدن حقوق', 'later'),
+          ('توکنایزر', 'در حال طراحی برای انگلیسی و آلمانی', 'plan'), ('معماری مدل', 'طراحی و بررسی', 'plan'), ('آموزش مدل', 'گام بعدی پس از روشن‌شدن حقوق', 'later'),
           ('حافظه، استدلال و یادگیری', 'هدف بعدی', 'later'), ('کاربرد عملی همراه با همکاران', 'هدف بعدی', 'later')],
     help_h='همکاری و حمایت',
-    help_p='گام بعدی با همراهی بهتر برداشته می‌شود. به دنبال دانشگاه‌ها، مراکز پژوهشی، شرکت‌ها و نهادهای حمایت‌کننده‌ای هستیم که مرحله‌به‌مرحله همراه شوند: از دسترسی پردازشی، تا یک مدل آزمایشی کوچک انگلیسی و سپس یک کاربرد همراه با یک شریک.',
+    help_p='گام بعدی با همراهی بهتر برداشته می‌شود. به دنبال دانشگاه‌ها، مراکز پژوهشی، شرکت‌ها و نهادهای حمایت‌کننده‌ای هستیم که مرحله‌به‌مرحله همراه شوند.',
     help=[('دسترسی پردازشی', 'زمان GPU، سرور و راهنمایی فنی.'), ('پژوهش', 'همکاری علمی و بازبینی.'),
           ('حقوق داده', 'مشاوره دربارهٔ حق نشر، حریم خصوصی و مجوزها.'), ('حمایت', 'گفت‌وگو دربارهٔ برنامه‌ها، همکاری و پشتیبانی آینده.')],
     subject='TOZI AI – همکاری',
@@ -107,12 +119,13 @@ def page(t):
     helps = ''.join(f'<article class="card"><h3>{a}</h3><p>{b}</p></article>' for a, b in t['help'])
     jump = ''.join(f'<a href="#{i}">{t["nav_" + k]}</a>' for i, k in [('story', 'story'), ('status', 'status'), ('roadmap', 'road'), ('support', 'help')])
     actions = f'<div class="actions"><a class="button" href="{mail}">{t["cta"]}</a><a class="button secondary" href="#support">{t["cta2"]}</a></div>'
+    stages = ''.join(f'<li><b>{a}</b><span>{b}</span></li>' for a, b in t['stages'])
     return (f'<main id="main" class="tozi"><p class="eyebrow">DELGRAPHYHA / TOZI AI</p><h1>{t["h1"]}</h1><p class="lead">{t["lead"]}</p>{actions}'
             f'<p class="tozi-jump">{jump}</p>'
             f'<section id="status"><h2>{t["status_h"]}</h2><ul class="tozi-facts">{facts}</ul><p class="tozi-fine">{t["source"]}</p><p>{t["honest"]}</p><p class="tozi-date">{t["date"]}</p></section>'
             f'<section id="story"><h2>{t["story_h"]}</h2>{p(t["story"])}</section>'
             f'<section id="roadmap"><h2>{t["road_h"]}</h2><ol class="tozi-road">{road}</ol><h3>{t["lang_h"]}</h3><p>{t["langs_p"]}</p></section>'
-            f'<section id="support"><h2>{t["help_h"]}</h2><p>{t["help_p"]}</p><div class="grid">{helps}</div>'
+            f'<section id="support"><h2>{t["help_h"]}</h2><p>{t["help_p"]}</p><div class="grid">{helps}</div><h3>{t["stages_h"]}</h3><ol class="tozi-road">{stages}</ol>'
             f'<div class="actions"><a class="button" href="{mail}">{t["cta"]}</a></div><p><a href="{mail}" dir="ltr">{MAIL}</a></p><p class="tozi-fine">{t["money"]}</p></section></main>')
 
 def banner(t, href):
