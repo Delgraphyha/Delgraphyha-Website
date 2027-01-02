@@ -153,7 +153,7 @@ for lang, t in T.items():
 
 # language chooser at "/": one compact line with all three languages
 r = read('index.html')
-r = re.sub(r'<aside class="tozi-cta".*?</aside>', '', r, flags=re.S)
+r = re.sub(r'<aside class="tozi-cta[ "].*?</aside>', '', r, flags=re.S)
 links = ''.join(f'<a class="button" lang="{l}" dir="{T[l]["dir"]}" href="{l}/tozi-ai.html">{T[l]["banner_h"]}</a>' for l in ('fa', 'de', 'en'))
 assert '<main>' in r
 r = r.replace('<main>', f'<main><aside class="tozi-cta tozi-cta-all" aria-label="TOZI AI">{links}</aside>', 1)
