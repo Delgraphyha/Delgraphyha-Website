@@ -1,0 +1,22 @@
+/* TOZI AI page and home-page call-to-action */
+.tozi-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;margin:0 0 24px;padding:16px 22px;border:2px solid #8f3b22;border-radius:8px;background:#fffaf1;color:#2f2a24}
+.tozi-cta div{display:flex;flex-direction:column;flex:1 1 260px}
+.tozi-cta strong{font-size:19px}
+.tozi-cta span{font-size:14px;color:#5a5448}
+.tozi-cta .button{background:#8f3b22;border-color:#8f3b22;color:#fff}
+.tozi-cta-all{justify-content:center;margin-top:16px}
+.tozi-date{display:inline-block;font-size:13px;border:1px solid #d8d0c2;border-radius:999px;padding:4px 14px;background:#faf7f0;color:#2f2a24}
+.tozi-notice{border-inline-start:4px solid #8f3b22;background:#faf7f0;color:#2f2a24;padding:12px 16px}
+.tozi-jump{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:20px}
+.tozi-facts{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.tozi-facts li,.tozi-road li{border:1px solid #d8d0c2;border-radius:6px;background:#faf7f0;color:#2f2a24;padding:12px 16px}
+.tozi-facts b{display:block;font-size:24px}
+.tozi-facts span{font-size:14px;color:#5a5448}
+.tozi-road{padding-inline-start:28px}
+.tozi-road li{margin-bottom:8px}
+.tozi-road span{display:block;font-size:14px;color:#5a5448}
+.tozi-road li.done{border-inline-start:6px solid #3f6b3a}
+.tozi-road li.now{border-inline-start:6px solid #b0741f}
+.tozi-road li.plan{border-inline-start:6px solid #3d5f8a}
+.tozi-road li.later{border-inline-start:6px solid #8a857a}
+.tozi-fine{font-size:14px}

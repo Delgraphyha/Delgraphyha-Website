@@ -1,6 +1,6 @@
 # Idempotent SEO head injection + sitemap.xml for the static site. Run from the repo root: python3 tools/seo_inject.py
 import io,os,re,subprocess,datetime
-BASE='https://www.delgraphyha.com'; LANGS=['en','de','fa']; PAGES=['index','contact','impressum','music','order','privacy','shorts-factory','stories','terms']
+BASE='https://www.delgraphyha.com'; LANGS=['en','de','fa']; PAGES=['index','contact','impressum','music','order','privacy','shorts-factory','stories','terms','tozi-ai']
 def clean(l,n): return f'{BASE}/{l}/' if n=='index' else f'{BASE}/{l}/{n}'
 def lastmod(path):
     try: d=subprocess.check_output(['git','log','-1','--format=%cs','--',path],text=True).strip()

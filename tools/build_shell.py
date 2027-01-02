@@ -12,7 +12,7 @@ loc = {l: json.load(open(f'{ROOT}/i18n/locales/{l}.json', encoding='utf-8')) for
 def header(lang, page):
     t = loc[lang]
     def cur(h): return ' aria-current="page"' if page == h else ''
-    nav = ''.join(f'<a href="{h}"{cur(h)}>{t["nav_"+k]}</a>' for k, h in [('home','index.html'),('music','music.html'),('stories','stories.html'),('order','order.html')])
+    nav = ''.join(f'<a href="{h}"{cur(h)}>{t["nav_"+k]}</a>' for k, h in [('home','index.html'),('music','music.html'),('stories','stories.html'),('order','order.html'),('tozi','tozi-ai.html')])
     sf, cs = f'{APP}/?lang={lang}', f'{CREATOR}/{lang}/index.html'
     products = (f'<details class="dd prod"><summary>{t["products"]}</summary><div class="panel" role="group" aria-label="{t["products"]}">'
                 f'<a class="item" href="shorts-factory.html"{cur("shorts-factory.html")}><b>Shorts Factory</b><span>{t["prod_sf_d"]}</span></a>'
